@@ -1,0 +1,8 @@
+# Ignore node modules if added
+node_modules/
+# Ignore system files
+.DS_Store
+Thumbs.db
+# Ignore build/temp
+dist/
+build/
